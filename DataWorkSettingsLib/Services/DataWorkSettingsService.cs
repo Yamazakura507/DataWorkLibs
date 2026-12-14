@@ -1,4 +1,4 @@
-using IKP.Client.Api.Models;
+using IKP.Client.Api.Models.Requests.Query;
 using IKP.Client.DataWork.Interfaces;
 using IKP.Client.DataWork.Models;
 using PagingLib.Enums;
